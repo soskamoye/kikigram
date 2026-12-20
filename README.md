@@ -8,4 +8,4 @@ Android-first React Native/Expo prototype with a purple upward-looking crystal l
 npx expo start --android
 ```
 
-This is the client shell. Telegram API and a separate Kikigram backend should be connected after the UI foundation is approved.
+Telegram credentials belong in local `.env` only. Never commit `.env`; Android should call a backend that owns Telegram authorization and sessions.
